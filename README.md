@@ -1,7 +1,7 @@
 Hi 👋 My name is Emir BURGAZLI
 ==============================
 
-CTO | Senior Software Architect
+Software Team Lead | Senior Software Architect
 -----------------
 
 Hello! I am a backend developer with over 7 years of experience in the field. Building strong foundations behind sustainable and reliable applications is my passion. Working across all steps of the software development process, from designing databases to creating APIs and implementing security measures, excites me. My main focus lies in the languages of C# and Java. I have been working with these languages for a long time and possess a strong skill set in both. With a solution-oriented approach, I can tackle complex problems, optimize performance, and produce efficient code. Additionally, I have a deep understanding of database management and querying. Furthermore, I have skills in frontend development as well. I can design user-friendly and visually appealing user interfaces using HTML, CSS, and JavaScript. I bring a professional approach to my frontend projects by utilizing tools such as Bootstrap, jQuery, TypeScript, and Knockout.js. GitHub serves as an important platform for showcasing and sharing my work with other developers. I publish my personal projects, contribute to open-source projects, and document my experiences here. I am actively engaged on GitHub, driven by the desire to continually improve and learn. I am excited to explore new technologies and expand my skill set. I value teamwork and seek opportunities to work on innovative projects and collaborate with fellow developers. Take a look at my projects, and together, I believe we can create high-quality, user-centric, and robust software.
